@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI E-commerce Product Information and Image Suite",
+  "description": "A comprehensive tool for e-commerce professionals to extract product data from images and generate high-quality marketing assets including studio shots, lifestyle images, and social media banners.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
